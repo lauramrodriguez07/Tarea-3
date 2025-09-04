@@ -33,3 +33,5 @@ Investigacion de comandos <br>
 <strong> 8. Paquetes </strong><br>
 <img width="890" height="348" alt="image" src="https://github.com/user-attachments/assets/ffabf549-e1b0-4c7b-ab36-7b8770a068fb" />
 <img width="1001" height="477" alt="image" src="https://github.com/user-attachments/assets/769add0b-9756-46bd-b92c-d8bda7c09c24" />
+<strong> PARTE FINAL </strong><br>
+<img width="1212" height="595" alt="image" src="https://github.com/user-attachments/assets/dc31c44c-5ce6-4bce-a241-ab26fc62c54a" />
